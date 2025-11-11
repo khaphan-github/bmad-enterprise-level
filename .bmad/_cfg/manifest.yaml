@@ -1,0 +1,10 @@
+installation:
+  version: 6.0.0-alpha.8
+  installDate: '2025-11-11T04:21:06.582Z'
+  lastUpdated: '2025-11-11T04:21:06.582Z'
+modules:
+  - core
+  - bmm
+ides:
+  - github-copilot
+  - gemini
